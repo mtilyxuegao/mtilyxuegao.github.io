@@ -26,14 +26,16 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 <div class="news-feed" markdown="1">
 
+- **[Dec 2026]** **Averages Hide Starvation** accepted to **AAAI 2027** 🎉!
 - **[Dec 2026]** Attending **[NeurIPS 2026](https://neurips.cc/Conferences/2026)** in Sydney 🇦🇺! Feel free to reach out if you'd like to chat!
+- **[Nov 2026]** Released **Composable Soft-Prompt Distillation of RL Experts**, toward continual post-training! [[Paper]](https://arxiv.org/abs/2611.27376)
 - **[Nov 2026]** Attended **[SGLang & LMSYS Summit 2026](https://www.sglang.io/summit-2026)** in San Francisco!
 - **[Nov 2026]** **Did the Judge See the Answer?** accepted to **WSDM 2027** 🎉!
 - **[Oct 2026]** Contributed to the launch of **[Together Post-Training](https://www.together.ai/blog/together-post-training)** 🚀: RL and SFT with your own training loop on Together AI!
 - **[Oct 2026]** Released **[ORL](https://introspective-diffusion.github.io/orl-dlm/)** for Diffusion LLMs! [[Paper]](https://arxiv.org/abs/2610.20687)
 - **[Sep 2026]** Released **QATFactory** for deployment-aligned quantization-aware training of LLMs! [[Paper]](https://arxiv.org/abs/2609.39223)
 - **[Sep 2026]** **[OSCAR](https://oscar-quantize.github.io/)** paper accepted to **NeurIPS 2026** 🎉! [[Paper]](https://arxiv.org/abs/2605.17757)
-- **[Sep 2026]** **OS-Omni** accepted to **NeurIPS 2026 Evaluations & Datasets Track**! [[Paper]](https://openreview.net/forum?id=UlijzWpwGW)
+- **[Sep 2026]** **[OS-Omni](https://os-copilot.github.io/OS-Omni-Home/)** accepted to **NeurIPS 2026 Evaluations & Datasets Track**! [[Paper]](https://arxiv.org/abs/2611.34232)
 - **[Sep 2026]** **Local or Escalate?** accepted to **NeurIPS 2026 Real-Time Conversational Agents Workshop**! [[Paper]](https://arxiv.org/abs/2611.01639)
 - **[Jul 2026]** Joined **[Together AI](https://www.together.ai/)** full-time as an **AI Researcher**!
 - **[Jul 2026]** Released first-author paper **PaperPilot**, accepted to **COLM 2026 LM4Sci Workshop**! [[Paper]](https://arxiv.org/abs/2607.00597)
@@ -76,13 +78,14 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 <div class="pub-list" markdown="1">
 
+- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**
 - <span class="pub-venue">WSDM 2027</span> **Did the Judge See the Answer? A Crossed Dose–Response Audit of LLM Relevance Judgments**
 - <span class="pub-venue">NeurIPS 2026</span> **OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization**<br>
   Zhongzhu Zhou<sup>*</sup>, Donglin Zhuang<sup>*</sup>, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2605.17757) [[Code]](https://github.com/FutureMLS-Lab/OSCAR) [[Project]](https://oscar-quantize.github.io/)
-- <span class="pub-venue">NeurIPS 2026 E&D Track</span> **OS-Omni: A Cross-Platform Benchmark for Generalist Computer-Using Agents**<br>
+- <span class="pub-venue">NeurIPS 2026 E&D Track</span> **OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms**<br>
   Hui Shen, Yunta Hsieh, Jianing Ma, …, **Jisen Li**, et al.<br>
-  [[Paper]](https://openreview.net/forum?id=UlijzWpwGW)
+  [[Paper]](https://arxiv.org/abs/2611.34232) [[Code]](https://github.com/OS-Copilot/OS-Omni) [[Project]](https://os-copilot.github.io/OS-Omni-Home/)
 - <span class="pub-venue">ICML 2026</span> **ProtocolBench: Which LLM MultiAgent Protocol to Choose?**<br>
   Hongyi Du<sup>*</sup>, Jiaqi Su<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2510.17149) [[Code]](https://github.com/ulab-uiuc/AgentProtocols)
@@ -98,6 +101,9 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 - <span class="pub-venue">NeurIPS 2026 Workshop</span> **Local or Escalate? Post-Training Expert Routing for Real-Time Duplex Speech Models**<br>
   Ruoyu He<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.01639)
+- <span class="pub-venue">Preprint</span> **Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**<br>
+  Zhen Zhang<sup>*</sup>, Changyi Yang<sup>*</sup>, Xuehai He, …, **Jisen Li**, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2611.27376)
 - <span class="pub-venue">Preprint</span> **On-Policy Residual Learning for Diffusion Language Models** (ORL)<br>
   Yifan Yu<sup>*</sup>, Yuqing Jian<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2610.20687) [[Code]](https://github.com/Introspective-Diffusion/ORL) [[Project]](https://introspective-diffusion.github.io/orl-dlm/)
