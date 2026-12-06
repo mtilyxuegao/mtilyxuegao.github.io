@@ -26,6 +26,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 <div class="news-feed" markdown="1">
 
+- **[Dec 2026]** Attending **[NeurIPS 2026](https://neurips.cc/Conferences/2026)** in Sydney 🇦🇺! Feel free to reach out if you'd like to chat!
 - **[Nov 2026]** Attended **[SGLang & LMSYS Summit 2026](https://www.sglang.io/summit-2026)** in San Francisco!
 - **[Nov 2026]** **Did the Judge See the Answer?** accepted to **WSDM 2027** 🎉!
 - **[Oct 2026]** Contributed to the launch of **[Together Post-Training](https://www.together.ai/blog/together-post-training)** 🚀: RL and SFT with your own training loop on Together AI!
