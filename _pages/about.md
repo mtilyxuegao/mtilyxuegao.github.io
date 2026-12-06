@@ -86,7 +86,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 - <span class="pub-venue">NeurIPS 2026 E&D Track</span> **OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms**<br>
   Hui Shen, Yunta Hsieh, Jianing Ma, …, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.34232) [[Code]](https://github.com/OS-Copilot/OS-Omni) [[Project]](https://os-copilot.github.io/OS-Omni-Home/)
-- <span class="pub-venue">ICML 2026</span> **ProtocolBench: Which LLM MultiAgent Protocol to Choose?**<br>
+- <span class="pub-venue">ICML 2026</span> **ProtocolBench: Which LLM Multi-Agent Protocol to Choose?**<br>
   Hongyi Du<sup>*</sup>, Jiaqi Su<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2510.17149) [[Code]](https://github.com/ulab-uiuc/AgentProtocols)
 - <span class="pub-venue">ICML 2026</span> **When RL Meets Adaptive Speculative Training: A Unified Training–Serving System** (Aurora)<br>
@@ -101,6 +101,12 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 - <span class="pub-venue">NeurIPS 2026 Workshop</span> **Local or Escalate? Post-Training Expert Routing for Real-Time Duplex Speech Models**<br>
   Ruoyu He<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.01639)
+- <span class="pub-venue">Preprint</span> **GameSWE: Evaluating Coding Agents in Live Game Runtimes**<br>
+  Hui Shen<sup>*</sup>, Zhihan Liu<sup>*</sup>, Xingzhi Li<sup>*</sup>, …, **Jisen Li**, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2611.39516)
+- <span class="pub-venue">Preprint</span> **WingBench: Benchmarking How AI Agents Search for Better Designs**<br>
+  Yiming Yang<sup>*</sup>, David Xia<sup>*</sup>, **Jisen Li**, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench)
 - <span class="pub-venue">Preprint</span> **Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**<br>
   Zhen Zhang<sup>*</sup>, Changyi Yang<sup>*</sup>, Xuehai He, …, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.27376)
