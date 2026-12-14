@@ -132,15 +132,15 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 - **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
 - **Quantization-Aware Training ([QATFactory](https://arxiv.org/abs/2609.39223)):** Quantization-aware distillation and RL framework for LLMs that exports deployment-ready NVFP4, MXFP4, and Q4_K models.
 
-### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
-
-- **Real-Time Multimodal Inference ([SGLang-Omni](https://github.com/sgl-project/sglang-omni)):** Leading the Performance & Evaluation workstream for full-duplex serving in SGLang-Omni's unified runtime for full-duplex, turn-based, and cascaded speech systems, focusing on concurrency, interruption handling, and benchmarking; acknowledged in the [official SGLang blog](https://www.sglang.io/blog/omni-interactive-runtime).
-
 ### ![Together AI](../images/together.svg){: width="24px"} Together AI – Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jan 2026 – May 2026*</span>
 
 - **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Built a training-serving system that continuously learns speculators from live inference traces, achieving 1.45× speedup on frontier models.
 - **KV-Cache Quantization ([SAW-INT4](https://arxiv.org/abs/2604.19157)):** Token-wise INT4 KV-cache quantization with block-diagonal Hadamard rotation, near-lossless at zero serving overhead.
 - **KV-Cache Quantization ([OSCAR](https://oscar-quantize.github.io/)):** Offline covariance-aware rotation for 2-bit KV-cache quantization, with ~8× memory reduction and up to 7× throughput.
+
+### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
+
+- **Real-Time Multimodal Inference ([SGLang-Omni](https://github.com/sgl-project/sglang-omni)):** Leading the Performance & Evaluation workstream for full-duplex serving in SGLang-Omni's unified runtime for full-duplex, turn-based, and cascaded speech systems, focusing on concurrency, interruption handling, and benchmarking; acknowledged in the [official SGLang blog](https://www.sglang.io/blog/omni-interactive-runtime).
 
 ### ![Nexa AI](../images/Nexa.png){: width="24px"} Nexa AI <span style="font-size: 0.8em; font-weight: normal;">(acquired by Qualcomm)</span> – AI Research Engineer Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Dec 2025*</span>
 
