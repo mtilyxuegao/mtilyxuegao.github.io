@@ -126,7 +126,9 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jul 2026 – Present*</span>
 
-- **RL Post-Training Platform ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Contributed to Together's post-training service, which lets users write their own SFT/RL training loops while the platform handles trainer–generator orchestration, asynchronous RL, and multi-LoRA serving.
+- **RL Post-Training Platform ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Building production-scale RL post-training systems behind Together's post-training service, which lets users write their own SFT/RL training loops while the platform handles full-weight/LoRA training, trainer–generator orchestration, asynchronous RL, and multi-LoRA serving.
+- **Async RL Reliability:** Improved the reliability of large-scale full-weight and async RL training, including checkpoint resumption, weight synchronization, generator recovery, and fault tolerance.
+- **RL Algorithm Research:** Benchmarking policy-optimization objectives for async RL, studying how importance sampling, KL regularization, and policy staleness affect quality and stability.
 - **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
 - **Quantization-Aware Training ([QATFactory](https://arxiv.org/abs/2609.39223)):** Quantization-aware distillation and RL framework for LLMs that exports deployment-ready NVFP4, MXFP4, and Q4_K models.
 
