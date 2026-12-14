@@ -124,19 +124,12 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ## Industry Experience
 
-### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jul 2026 – Present*</span>
+### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Present*</span>
 
-- **RL Post-Training Platform ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Building production-scale RL post-training systems behind Together's post-training service, which lets users write their own SFT/RL training loops while the platform handles full-weight/LoRA training, trainer–generator orchestration, asynchronous RL, and multi-LoRA serving.
-- **Async RL Reliability:** Improved the reliability of large-scale full-weight and async RL training, including checkpoint resumption, weight synchronization, generator recovery, and fault tolerance.
-- **RL Algorithm Research:** Benchmarking policy-optimization objectives for async RL, studying how importance sampling, KL regularization, and policy staleness affect quality and stability.
-- **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
-- **Quantization-Aware Training ([QATFactory](https://arxiv.org/abs/2609.39223)):** Quantization-aware distillation and RL framework for LLMs that exports deployment-ready NVFP4, MXFP4, and Q4_K models.
-
-### ![Together AI](../images/together.svg){: width="24px"} Together AI – Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jan 2026 – May 2026*</span>
-
-- **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Built a training-serving system that continuously learns speculators from live inference traces, achieving 1.45× speedup on frontier models.
-- **KV-Cache Quantization ([SAW-INT4](https://arxiv.org/abs/2604.19157)):** Token-wise INT4 KV-cache quantization with block-diagonal Hadamard rotation, near-lossless at zero serving overhead.
-- **KV-Cache Quantization ([OSCAR](https://oscar-quantize.github.io/)):** Offline covariance-aware rotation for 2-bit KV-cache quantization, with ~8× memory reduction and up to 7× throughput.
+- **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, asynchronous RL, full-weight/LoRA training, and multi-LoRA serving.
+- **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning for diffusion LLMs, achieving ~6.9× end-to-end throughput.
+- **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Training–serving system that learns speculators from live inference traces, achieving 1.45× speedup.
+- **Quantization ([OSCAR](https://oscar-quantize.github.io/), [Kitty](https://github.com/Summer-Summer/Kitty), [SAW-INT4](https://arxiv.org/abs/2604.19157), [QATFactory](https://arxiv.org/abs/2609.39223)):** 2–4-bit KV-cache quantization at near-FP16 accuracy, and quantization-aware training that exports deployment-ready low-bit models.
 
 ### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
 
@@ -155,10 +148,6 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 - **Multimodal Recommendation:** Developed **Rec-Qwen**, a LLaVA-style recommender aligning user and content embeddings to a frozen Qwen2.5 backbone, with a 28% CTR accuracy gain.
 
 ## Academic Research
-
-### ![Together AI](../images/together.svg){: width="24px"} Together AI <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2025 – Dec 2025*</span>
-
-- **KV Cache Quantization ([Kitty](https://github.com/Summer-Summer/Kitty)):** Mixed-precision 2-bit KV caching with dynamic channel-wise precision boost, achieving 8× memory reduction at near-zero accuracy loss. Supervised by **[Dr. Shirley Wu](https://xwushirley.github.io/)**.
 
 ### ![UIUC](../images/uiuc.png){: width="24px"} University of Illinois Urbana-Champaign <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jul 2025 – Present*</span>
 
