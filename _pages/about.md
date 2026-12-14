@@ -124,7 +124,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ## Industry Experience
 
-### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Present*</span>
+### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2025 – Present*</span>
 
 - **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, asynchronous RL, full-weight/LoRA training, and multi-LoRA serving.
 - **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning for diffusion LLMs, achieving ~6.9× end-to-end throughput.
