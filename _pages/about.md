@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. I recently graduated with a B.S. in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign (UIUC)**. My research interests focus on **reinforcement learning (RL), inference, and AI agents**. At **Together AI**, I work on **RL algorithms and platforms** in collaboration with **[Ivan Provilkov](https://www.linkedin.com/in/ivan-provilkov/)** and **[Max Ryabinin](https://mryab.github.io/)**, and previously worked on speculative decoding and quantization with **[Dr. Shirley Wu](https://xwushirley.github.io/)** and **[Dr. Ben Athiwaratkun](https://benathi.github.io/)**. I also lead the Performance & Evaluation workstream of **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
+Hello! I am **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. I recently graduated with a B.S. in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign (UIUC)**. My research interests focus on **reinforcement learning (RL), inference, and AI agents**. At **Together AI**, I work on **RL algorithms and platforms** in collaboration with **[Ivan Provilkov](https://www.linkedin.com/in/ivan-provilkov/)** and **[Max Ryabinin](https://mryab.github.io/)**, and previously worked on speculative decoding and quantization with **[Dr. Shirley Wu](https://xwushirley.github.io/)** and **[Dr. Ben Athiwaratkun](https://benathi.github.io/)**. I also lead Performance & Evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
 
 In industry experience, I have interned at **Nexa AI**, where I worked on on-device models and AI agents; at **Snowflake**, focusing on embedding models and hybrid retrieval systems; and at **TikTok**, where I developed multimodal recommendation models.
 
@@ -126,18 +126,18 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2025 – Present*</span>
 
-- **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, asynchronous RL, full-weight/LoRA training, and multi-LoRA serving.
-- **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning for diffusion LLMs, achieving ~6.9× end-to-end throughput.
-- **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Training–serving system that learns speculators from live inference traces, achieving 1.45× speedup.
-- **Quantization ([OSCAR](https://oscar-quantize.github.io/), [Kitty](https://github.com/Summer-Summer/Kitty), [SAW-INT4](https://arxiv.org/abs/2604.19157), [QATFactory](https://arxiv.org/abs/2609.39223)):** 2–4-bit KV-cache quantization at near-FP16 accuracy, and quantization-aware training that exports deployment-ready low-bit models.
+- **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, async RL, trainer–generator orchestration, full-weight/LoRA training, and multi-LoRA serving.
+- **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
+- **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Training–serving system that continuously learns speculators from live inference traces, achieving 1.45× speedup on frontier models.
+- **Quantization ([OSCAR](https://oscar-quantize.github.io/), [Kitty](https://github.com/Summer-Summer/Kitty), [SAW-INT4](https://arxiv.org/abs/2604.19157), [QATFactory](https://arxiv.org/abs/2609.39223)):** 2–4-bit KV-cache quantization at near-FP16 accuracy and quantization-aware training for low-bit deployment.
 
 ### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
 
-- **Real-Time Multimodal Inference ([SGLang-Omni](https://github.com/sgl-project/sglang-omni)):** Leading the Performance & Evaluation workstream for full-duplex serving in SGLang-Omni's unified runtime for full-duplex, turn-based, and cascaded speech systems, focusing on concurrency, interruption handling, and benchmarking; acknowledged in the [official SGLang blog](https://www.sglang.io/blog/omni-interactive-runtime).
+- **Real-Time Multimodal Inference ([SGLang-Omni](https://github.com/sgl-project/sglang-omni)):** Leading Performance & Evaluation for serving full-duplex, turn-based, and cascaded speech models, focusing on concurrency, interruption handling, and benchmarking; acknowledged in the [SGLang blog](https://www.sglang.io/blog/omni-interactive-runtime).
 
 ### ![Nexa AI](../images/Nexa.png){: width="24px"} Nexa AI <span style="font-size: 0.8em; font-weight: normal;">(acquired by Qualcomm)</span> – AI Research Engineer Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Dec 2025*</span>
 
-- **On-Device AI Agent:** Built an on-device tool-use agent with Qwen3-VL and contributed to **[nexa-sdk](https://github.com/NexaAI/nexa-sdk)** for efficient NPU inference.
+- **On-Device AI Agent:** Built an on-device Qwen3-VL agent for multimodal MCP tool use and browser tasks, and contributed to **[nexa-sdk](https://github.com/NexaAI/nexa-sdk)** for efficient NPU inference.
 
 ### ![Snowflake](../images/snow.png){: width="24px"} Snowflake – Software Engineer Intern (AI/ML) <span style="float: right; font-size: 0.9em; font-weight: normal;">*May 2025 – Aug 2025*</span>
 
@@ -145,19 +145,19 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ### ![TikTok](../images/tiktok.png){: width="24px"} TikTok – Machine Learning Engineer Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Aug 2024 – Dec 2024*</span>
 
-- **Multimodal Recommendation:** Developed **Rec-Qwen**, a LLaVA-style recommender aligning user and content embeddings to a frozen Qwen2.5 backbone, with a 28% CTR accuracy gain.
+- **Multimodal Recommendation:** Built **Rec-Qwen**, a LLaVA-style recommender aligning user and content embeddings to a frozen Qwen2.5, with a 28% CTR accuracy gain.
 
 ## Academic Research
 
 ### ![UIUC](../images/uiuc.png){: width="24px"} University of Illinois Urbana-Champaign <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jul 2025 – Present*</span>
 
-- **Scientific Literature Search Agent ([PaperPilot](https://arxiv.org/abs/2607.00597)):** Multi-turn search agent that induces executable DAG workflows over paper-search tools, improving Hit@5 from 58.0 to 77.0. Supervised by **[Prof. Bingxin Zhao](https://www.bingxinzhao.com/)** and **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**.
-- **AI Agent Protocol Benchmarking ([ProtocolBench](https://github.com/ulab-uiuc/AgentProtocols)):** Built a unified benchmark for multi-agent communication protocols and ProtocolRouter, which selects protocols from task and runtime signals, improving failure recovery by up to 18%. Supervised by **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**.
+- **Scientific Literature Search Agent ([PaperPilot](https://arxiv.org/abs/2607.00597)):** Multi-turn literature search agent that induces executable DAG workflows over paper-search tools, improving Hit@5 from 58.0 to 77.0. Supervised by **[Prof. Bingxin Zhao](https://www.bingxinzhao.com/)** and **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**.
+- **Agent Protocol Benchmarking ([ProtocolBench](https://github.com/ulab-uiuc/AgentProtocols)):** Built a benchmark for multi-agent protocols and ProtocolRouter, which picks protocols from task and runtime signals, improving failure recovery by up to 18%. Supervised by **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**.
 
 ### Earlier Research <span style="float: right; font-size: 0.9em; font-weight: normal;">*2020 – 2024*</span>
 
-- **University of Chicago (Globus Lab):** AI model deployment on HPC. Supervised by **[Dr. Eliu A. Huerta](https://scholar.google.com/citations?user=CZQuCS0AAAAJ&hl=en)**.
-- **Tsinghua University:** Non-contact HRV monitoring with computer vision. Supervised by **[Prof. Yongqiang Lyu](https://www.linkedin.com/in/yongqianglu/)**.
+- **University of Chicago (Globus Lab):** Deployed AI/ML science models on the Garden platform with GPU inference on Delta HPC. Supervised by **[Dr. Eliu A. Huerta](https://scholar.google.com/citations?user=CZQuCS0AAAAJ&hl=en)**.
+- **Tsinghua University:** Non-contact heart-rate variability (HRV) monitoring with computer vision and remote photoplethysmography. Supervised by **[Prof. Yongqiang Lyu](https://www.linkedin.com/in/yongqianglu/)**.
 
 ## Education
 
