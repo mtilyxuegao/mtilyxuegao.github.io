@@ -126,7 +126,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2025 – Present*</span>
 
-- **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, async RL, trainer–generator orchestration, full-weight/LoRA training, and multi-LoRA serving.
+- **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, async RL, trainer–generator orchestration, full-weight/LoRA training, and multi-LoRA serving. Also improved async RL fault tolerance and studied how policy staleness affects training stability.
 - **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
 - **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Training–serving system that continuously learns speculators from live inference traces, achieving 1.45× speedup on frontier models.
 - **Quantization ([OSCAR](https://oscar-quantize.github.io/), [Kitty](https://github.com/Summer-Summer/Kitty), [SAW-INT4](https://arxiv.org/abs/2604.19157), [QATFactory](https://arxiv.org/abs/2609.39223)):** 2–4-bit KV-cache quantization at near-FP16 accuracy and quantization-aware training for low-bit deployment.
