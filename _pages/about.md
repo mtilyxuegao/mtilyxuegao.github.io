@@ -26,6 +26,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 <div class="news-feed" markdown="1">
 
+- **[Dec 2026]** **WingBench** accepted to **ICLR 2027** 🎉! [[Paper]](https://arxiv.org/abs/2611.28418)
 - **[Dec 2026]** **Averages Hide Starvation** accepted to **AAAI 2027** 🎉!
 - **[Dec 2026]** Attending **[NeurIPS 2026](https://neurips.cc/Conferences/2026)** in Sydney 🇦🇺! Feel free to reach out if you'd like to chat!
 - **[Nov 2026]** Released **Composable Soft-Prompt Distillation of RL Experts**, toward continual post-training! [[Paper]](https://arxiv.org/abs/2611.27376)
@@ -74,11 +75,15 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ## Selected Publications
 
-<sup>*</sup> Equal contribution, <sup>†</sup> Core contributor. Full list on [Google Scholar](https://scholar.google.com/citations?user=ILdf8hYAAAAJ&hl=en).
+<sup>*</sup> Equal contribution, <sup>†</sup> Corresponding author, <sup>‡</sup> Core contributor. Full list on [Google Scholar](https://scholar.google.com/citations?user=ILdf8hYAAAAJ&hl=en).
 
 <div class="pub-list" markdown="1">
 
-- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**
+- <span class="pub-venue">ICLR 2027</span> **WingBench: Benchmarking How AI Agents Search for Better Designs**<br>
+  Yiming Yang<sup>*</sup>, David Xia<sup>*</sup>, **Jisen Li**, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench)
+- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**<br>
+  **Jisen Li**<sup>*†</sup>, Zhizhou Sha<sup>*</sup>, Xu Yang<sup>*</sup>, Yuqing Jian, Zhongzhu Zhou
 - <span class="pub-venue">WSDM 2027</span> **Did the Judge See the Answer? A Crossed Dose–Response Audit of LLM Relevance Judgments**
 - <span class="pub-venue">NeurIPS 2026</span> **OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization**<br>
   Zhongzhu Zhou<sup>*</sup>, Donglin Zhuang<sup>*</sup>, **Jisen Li**, et al.<br>
@@ -90,10 +95,10 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
   Hongyi Du<sup>*</sup>, Jiaqi Su<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2510.17149) [[Code]](https://github.com/ulab-uiuc/AgentProtocols)
 - <span class="pub-venue">ICML 2026</span> **When RL Meets Adaptive Speculative Training: A Unified Training–Serving System** (Aurora)<br>
-  Junxiong Wang<sup>*†</sup>, Fengxiang Bie<sup>*†</sup>, **Jisen Li**<sup>†</sup>, et al.<br>
+  Junxiong Wang<sup>*‡</sup>, Fengxiang Bie<sup>*‡</sup>, **Jisen Li**<sup>‡</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2602.06932) [[Code]](https://github.com/togethercomputer/aurora) [[Project]](https://aurora-spec-ai.github.io/)
 - <span class="pub-venue">MLSys 2026 Oral</span> **Kitty: Accurate and Efficient 2-bit KV Cache Quantization with Dynamic Channel-wise Precision Boost**<br>
-  Haojun Xia<sup>†</sup>, Xiaoxia Wu<sup>†</sup>, **Jisen Li**<sup>†</sup>, et al.<br>
+  Haojun Xia<sup>‡</sup>, Xiaoxia Wu<sup>‡</sup>, **Jisen Li**<sup>‡</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2511.18643) [[Code]](https://github.com/Summer-Summer/Kitty)
 - <span class="pub-venue">COLM 2026 Workshop</span> **Multi-Turn Agentic Scientific Literature Search via Workflow Induction** (PaperPilot)<br>
   **Jisen Li**, Bingxuan Li, Nanyi Jiang, et al.<br>
@@ -104,9 +109,6 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 - <span class="pub-venue">Preprint</span> **GameSWE: Evaluating Coding Agents in Live Game Runtimes**<br>
   Hui Shen<sup>*</sup>, Zhihan Liu<sup>*</sup>, Xingzhi Li<sup>*</sup>, …, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.39516)
-- <span class="pub-venue">Preprint</span> **WingBench: Benchmarking How AI Agents Search for Better Designs**<br>
-  Yiming Yang<sup>*</sup>, David Xia<sup>*</sup>, **Jisen Li**, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench)
 - <span class="pub-venue">Preprint</span> **Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**<br>
   Zhen Zhang<sup>*</sup>, Changyi Yang<sup>*</sup>, Xuehai He, …, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.27376)
