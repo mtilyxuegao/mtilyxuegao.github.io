@@ -16,7 +16,8 @@ Previously, I interned at **Nexa AI**, where I worked on on-device models and AI
 
 Outside of research, I enjoy fitness and strategy games such as Go, and I'm always up for a game of billiards.
 
-*Think several moves ahead. Make every move count.*
+*“Think several moves ahead. Make every move count.”*
+{: .text-center}
 
 ## Research Interests
 
