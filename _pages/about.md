@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-excerpt: "About me"
+excerpt: "Jisen Li is an AI researcher at Together AI working on reinforcement learning, scalable post-training systems, efficient inference, and AI agents."
 author_profile: true
 redirect_from:
   - /about/
@@ -79,11 +79,11 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 <div class="pub-list" markdown="1">
 
+- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**<br>
+  **Jisen Li**<sup>*†</sup>, Zhizhou Sha<sup>*</sup>, Xu Yang<sup>*</sup>, Yuqing Jian, Zhongzhu Zhou
 - <span class="pub-venue">ICLR 2027</span> **WingBench: Benchmarking How AI Agents Search for Better Designs**<br>
   Yiming Yang<sup>*</sup>, David Xia<sup>*</sup>, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench)
-- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**<br>
-  **Jisen Li**<sup>*†</sup>, Zhizhou Sha<sup>*</sup>, Xu Yang<sup>*</sup>, Yuqing Jian, Zhongzhu Zhou
 - <span class="pub-venue">WSDM 2027</span> **Did the Judge See the Answer? A Crossed Dose–Response Audit of LLM Relevance Judgments**
 - <span class="pub-venue">NeurIPS 2026</span> **OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization**<br>
   Zhongzhu Zhou<sup>*</sup>, Donglin Zhuang<sup>*</sup>, **Jisen Li**, et al.<br>
