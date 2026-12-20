@@ -25,8 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Jisen Li"
   pronouns         : # example: "she/her"
-  job_title        : "AI Researcher"
-  bio              : "Math &amp; CS @ UIUC '26"
+  bio              : "B.S. Math & CS, UIUC '26<br>AI Researcher @Together AI"
   location         : # hidden, e.g. "San Francisco, CA"
   employer         : "Together AI"
   uri              : # URL
@@ -175,7 +174,6 @@ include:
   - _pages
   - files
 exclude:
-  - "_pages/*.disabled"
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -235,7 +233,7 @@ collections:
   #   output: true
   #   permalink: /:collection/:path/
   publications:
-    output: false  # Keep legacy publication pages offline.
+    output: true
     permalink: /:collection/:path/
   # portfolio:
   #   output: true

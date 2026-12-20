@@ -1,18 +1,20 @@
 ---
 permalink: /
 title: ""
-excerpt: "Jisen Li is an AI researcher at Together AI working on reinforcement learning, scalable post-training systems, efficient inference, and AI agents."
+excerpt: "About me"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I'm **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. I develop reinforcement learning algorithms and build systems for large-scale model post-training. I also lead performance and evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time multimodal inference.
+Hello! I am **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. I recently graduated with a B.S. in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign (UIUC)**. My research interests focus on **reinforcement learning (RL), inference, and AI agents**. At **Together AI**, I work on **RL algorithms and platforms** in collaboration with **[Ivan Provilkov](https://www.linkedin.com/in/ivan-provilkov/)** and **[Max Ryabinin](https://mryab.github.io/)**, and previously worked on speculative decoding and quantization with **[Dr. Shirley Wu](https://xwushirley.github.io/)** and **[Dr. Ben Athiwaratkun](https://benathi.github.io/)**. I also lead Performance & Evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
 
-I graduated *magna cum laude* from the **University of Illinois Urbana-Champaign (UIUC)** with a B.S. in Mathematics and Computer Science. I previously interned at **Nexa AI**, **Snowflake**, and **TikTok**.
+In industry experience, I have interned at **Nexa AI**, where I worked on on-device models and AI agents; at **Snowflake**, focusing on embedding models and hybrid retrieval systems; and at **TikTok**, where I developed multimodal recommendation models.
 
-Outside of research, I enjoy working out, playing Go, and shooting pool.
+In academic research, I have worked at **[UIUC U-Lab](https://ulab-uiuc.github.io/)** under the supervision of **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**, researching AI agent communication protocols and multi-agent benchmarking. I have also conducted research at the **University of Chicago** under the supervision of **[Dr. Eliu A. Huerta](https://scholar.google.com/citations?user=CZQuCS0AAAAJ&hl=en)**, focusing on AI deployment, and at **Tsinghua University** under the guidance of **[Prof. Yongqiang Lyu](https://www.linkedin.com/in/yongqianglu/)**, focusing on computer vision and digital signal processing.
+
+Outside of research, I enjoy fitness and strategy games such as Go, and I'm always up for a game of billiards. Whether it's a Go board or a pool table, I love games that reward careful planning and precise execution.
 
 ## Research Interests
 
@@ -22,11 +24,11 @@ Outside of research, I enjoy working out, playing Go, and shooting pool.
 
 ## News 🎉
 
-<div class="news-feed" role="region" aria-label="News" tabindex="0" markdown="1">
+<div class="news-feed" markdown="1">
 
-- **[Dec 2026]** **Averages Hide Starvation** accepted to **AAAI 2027** 🎉!
 - **[Dec 2026]** **WingBench** accepted to **ICLR 2027** 🎉! [[Paper]](https://arxiv.org/abs/2611.28418)
-- **[Dec 2026]** Attended **[NeurIPS 2026](https://neurips.cc/Conferences/2026)** in Sydney 🇦🇺!
+- **[Dec 2026]** **Averages Hide Starvation** accepted to **AAAI 2027** 🎉!
+- **[Dec 2026]** Attending **[NeurIPS 2026](https://neurips.cc/Conferences/2026)** in Sydney 🇦🇺! Feel free to reach out if you'd like to chat!
 - **[Nov 2026]** Released **Composable Soft-Prompt Distillation of RL Experts**, toward continual post-training! [[Paper]](https://arxiv.org/abs/2611.27376)
 - **[Nov 2026]** Attended **[SGLang & LMSYS Summit 2026](https://www.sglang.io/summit-2026)** in San Francisco!
 - **[Nov 2026]** **Did the Judge See the Answer?** accepted to **WSDM 2027** 🎉!
@@ -47,32 +49,18 @@ Outside of research, I enjoy working out, playing Go, and shooting pool.
 </div>
 
 <style>
-.news-feed {
-  max-height: 12em;
+.news-feed, .pub-list {
   overflow-y: auto;
   padding-right: 0.6em;
   margin-bottom: 1em;
   -webkit-overflow-scrolling: touch;
 }
-.news-feed::-webkit-scrollbar { width: 6px; }
-.news-feed::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.45); border-radius: 3px; }
-.news-feed::-webkit-scrollbar-track { background: transparent; }
+.news-feed { max-height: 12em; }
+.pub-list { max-height: 19em; }
+.news-feed::-webkit-scrollbar, .pub-list::-webkit-scrollbar { width: 6px; }
+.news-feed::-webkit-scrollbar-thumb, .pub-list::-webkit-scrollbar-thumb { background: rgba(128,128,128,0.45); border-radius: 3px; }
+.news-feed::-webkit-scrollbar-track, .pub-list::-webkit-scrollbar-track { background: transparent; }
 .pub-list ul { margin-top: 0; }
-.pub-list summary {
-  cursor: pointer;
-  width: fit-content;
-  padding: 0.55em 0;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-.pub-list summary:hover { color: var(--global-link-color); }
-.pub-list details:not([open]) .show-fewer,
-.pub-list details[open] .show-all { display: none; }
-.experience-date { float: right; font-size: 0.9em; font-weight: normal; }
-@media (max-width: 600px) {
-  .experience-date { display: block; float: none; margin-top: 0.25em; }
-}
 .pub-list li { margin-bottom: 0.8em; }
 .pub-venue {
   display: inline-block;
@@ -91,27 +79,11 @@ Outside of research, I enjoy working out, playing Go, and shooting pool.
 
 <div class="pub-list" markdown="1">
 
-- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**<br>
-  **Jisen Li**<sup>*†</sup>, Zhizhou Sha<sup>*</sup>, Xu Yang<sup>*</sup>, Yuqing Jian, Zhongzhu Zhou
 - <span class="pub-venue">ICLR 2027</span> **WingBench: Benchmarking How AI Agents Search for Better Designs**<br>
   Yiming Yang<sup>*</sup>, David Xia<sup>*</sup>, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench)
-- <span class="pub-venue">ICML 2026</span> **ProtocolBench: Which LLM Multi-Agent Protocol to Choose?**<br>
-  Hongyi Du<sup>*</sup>, Jiaqi Su<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2510.17149) [[Code]](https://github.com/ulab-uiuc/AgentProtocols)
-- <span class="pub-venue">Preprint</span> **On-Policy Residual Learning for Diffusion Language Models** (ORL)<br>
-  Yifan Yu<sup>*</sup>, Yuqing Jian<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2610.20687) [[Code]](https://github.com/Introspective-Diffusion/ORL) [[Project]](https://introspective-diffusion.github.io/orl-dlm/)
-- <span class="pub-venue">Preprint</span> **QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs**<br>
-  Weili Xu<sup>*</sup>, **Jisen Li**<sup>*</sup>, Yuqing Jian<sup>*</sup>, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2609.39223)
-- <span class="pub-venue">COLM 2026 Workshop</span> **Multi-Turn Agentic Scientific Literature Search via Workflow Induction** (PaperPilot)<br>
-  **Jisen Li**, Bingxuan Li, Nanyi Jiang, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2607.00597) [[Code]](https://github.com/mtilyxuegao/PaperPilot)
-
-<details markdown="1">
-<summary><span class="show-all">Show all publications (15)</span><span class="show-fewer">Show fewer publications</span></summary>
-
+- <span class="pub-venue">AAAI 2027</span> **Averages Hide Starvation: Acceptance-Return Curves for Persistent Agent Evaluation**<br>
+  **Jisen Li**<sup>*†</sup>, Zhizhou Sha<sup>*</sup>, Xu Yang<sup>*</sup>, Yuqing Jian, Zhongzhu Zhou
 - <span class="pub-venue">WSDM 2027</span> **Did the Judge See the Answer? A Crossed Dose–Response Audit of LLM Relevance Judgments**
 - <span class="pub-venue">NeurIPS 2026</span> **OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization**<br>
   Zhongzhu Zhou<sup>*</sup>, Donglin Zhuang<sup>*</sup>, **Jisen Li**, et al.<br>
@@ -119,12 +91,18 @@ Outside of research, I enjoy working out, playing Go, and shooting pool.
 - <span class="pub-venue">NeurIPS 2026 E&D Track</span> **OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms**<br>
   Hui Shen, Yunta Hsieh, Jianing Ma, …, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.34232) [[Code]](https://github.com/OS-Copilot/OS-Omni) [[Project]](https://os-copilot.github.io/OS-Omni-Home/)
+- <span class="pub-venue">ICML 2026</span> **ProtocolBench: Which LLM Multi-Agent Protocol to Choose?**<br>
+  Hongyi Du<sup>*</sup>, Jiaqi Su<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2510.17149) [[Code]](https://github.com/ulab-uiuc/AgentProtocols)
 - <span class="pub-venue">ICML 2026</span> **When RL Meets Adaptive Speculative Training: A Unified Training–Serving System** (Aurora)<br>
   Junxiong Wang<sup>*‡</sup>, Fengxiang Bie<sup>*‡</sup>, **Jisen Li**<sup>‡</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2602.06932) [[Code]](https://github.com/togethercomputer/aurora) [[Project]](https://aurora-spec-ai.github.io/)
 - <span class="pub-venue">MLSys 2026 Oral</span> **Kitty: Accurate and Efficient 2-bit KV Cache Quantization with Dynamic Channel-wise Precision Boost**<br>
   Haojun Xia<sup>‡</sup>, Xiaoxia Wu<sup>‡</sup>, **Jisen Li**<sup>‡</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2511.18643) [[Code]](https://github.com/Summer-Summer/Kitty)
+- <span class="pub-venue">COLM 2026 Workshop</span> **Multi-Turn Agentic Scientific Literature Search via Workflow Induction** (PaperPilot)<br>
+  **Jisen Li**, Bingxuan Li, Nanyi Jiang, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2607.00597) [[Code]](https://github.com/mtilyxuegao/PaperPilot)
 - <span class="pub-venue">NeurIPS 2026 Workshop</span> **Local or Escalate? Post-Training Expert Routing for Real-Time Duplex Speech Models**<br>
   Ruoyu He<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.01639)
@@ -134,63 +112,63 @@ Outside of research, I enjoy working out, playing Go, and shooting pool.
 - <span class="pub-venue">Preprint</span> **Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**<br>
   Zhen Zhang<sup>*</sup>, Changyi Yang<sup>*</sup>, Xuehai He, …, **Jisen Li**, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.27376)
+- <span class="pub-venue">Preprint</span> **On-Policy Residual Learning for Diffusion Language Models** (ORL)<br>
+  Yifan Yu<sup>*</sup>, Yuqing Jian<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2610.20687) [[Code]](https://github.com/Introspective-Diffusion/ORL) [[Project]](https://introspective-diffusion.github.io/orl-dlm/)
+- <span class="pub-venue">Preprint</span> **QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs**<br>
+  Weili Xu<sup>*</sup>, **Jisen Li**<sup>*</sup>, Yuqing Jian<sup>*</sup>, et al.<br>
+  [[Paper]](https://arxiv.org/abs/2609.39223)
 - <span class="pub-venue">Preprint</span> **SAW-INT4: System-Aware 4-Bit KV-Cache Quantization for Real-World LLM Serving**<br>
   Jinda Jia<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2604.19157) [[Code]](https://github.com/togethercomputer/saw-int4)
-
-</details>
 
 </div>
 
 ## Industry Experience
 
-### ![Together AI](../images/together.svg){: width="24px"} Together AI
-
-**AI Researcher** (Jul 2026 – Present) · **Research Intern** (Jan – May 2026)
-
-I work on RL algorithms and training systems with [Ivan Provilkov](https://www.linkedin.com/in/ivan-provilkov/) and [Max Ryabinin](https://mryab.github.io/). I first collaborated with Together AI on Kitty in September 2025 and worked on speculative decoding and quantization with [Dr. Shirley Wu](https://xwushirley.github.io/) and [Dr. Ben Athiwaratkun](https://benathi.github.io/).
+### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2025 – Present*</span>
 
 - **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, async RL, trainer–generator orchestration, full-weight/LoRA training, and multi-LoRA serving. Also improved async RL fault tolerance and studied how policy staleness affects training stability.
 - **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
 - **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Training–serving system that continuously learns speculators from live inference traces, achieving 1.45× speedup on frontier models.
 - **Quantization ([OSCAR](https://oscar-quantize.github.io/), [Kitty](https://github.com/Summer-Summer/Kitty), [SAW-INT4](https://arxiv.org/abs/2604.19157), [QATFactory](https://arxiv.org/abs/2609.39223)):** 2–4-bit KV-cache quantization at near-FP16 accuracy and quantization-aware training for low-bit deployment.
 
-### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span class="experience-date">*Sep 2026 – Present*</span>
+### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
 
 - **Real-Time Multimodal Inference ([SGLang-Omni](https://github.com/sgl-project/sglang-omni)):** Leading Performance & Evaluation for serving full-duplex, turn-based, and cascaded speech models, focusing on concurrency, interruption handling, and benchmarking; acknowledged in the [SGLang blog](https://www.sglang.io/blog/omni-interactive-runtime).
 
-### ![Nexa AI](../images/Nexa.png){: width="24px"} Nexa AI <span style="font-size: 0.8em; font-weight: normal;">(acquired by Qualcomm)</span> – AI Research Engineer Intern <span class="experience-date">*Oct 2025 – Dec 2025*</span>
+### ![Nexa AI](../images/Nexa.png){: width="24px"} Nexa AI <span style="font-size: 0.8em; font-weight: normal;">(acquired by Qualcomm)</span> – AI Research Engineer Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Dec 2025*</span>
 
 - **On-Device AI Agent:** Built an on-device Qwen3-VL agent for multimodal MCP tool use and browser tasks, and contributed to **[nexa-sdk](https://github.com/NexaAI/nexa-sdk)** for efficient NPU inference.
 
-### ![Snowflake](../images/snow.png){: width="24px"} Snowflake – Software Engineer Intern (AI/ML) <span class="experience-date">*May 2025 – Aug 2025*</span>
+### ![Snowflake](../images/snow.png){: width="24px"} Snowflake – Software Engineer Intern (AI/ML) <span style="float: right; font-size: 0.9em; font-weight: normal;">*May 2025 – Aug 2025*</span>
 
 - **Cortex Search:** Fine-tuned [Arctic Embed v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0) for retrieval (+15% nDCG) and built Gaussian-process auto-tuning for hybrid search, deployed to production.
 
-### ![TikTok](../images/tiktok.png){: width="24px"} TikTok – Machine Learning Engineer Intern <span class="experience-date">*Aug 2024 – Dec 2024*</span>
+### ![TikTok](../images/tiktok.png){: width="24px"} TikTok – Machine Learning Engineer Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Aug 2024 – Dec 2024*</span>
 
 - **Multimodal Recommendation:** Built **Rec-Qwen**, a LLaVA-style recommender aligning user and content embeddings to a frozen Qwen2.5, with a 28% CTR accuracy gain.
 
 ## Academic Research
 
-### ![UIUC](../images/uiuc.png){: width="24px"} [UIUC U-Lab](https://ulab-uiuc.github.io/) <span class="experience-date">*Jul 2025 – Present*</span>
+### ![UIUC](../images/uiuc.png){: width="24px"} University of Illinois Urbana-Champaign <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jul 2025 – Present*</span>
 
 - **Scientific Literature Search Agent ([PaperPilot](https://arxiv.org/abs/2607.00597)):** Multi-turn literature search agent that induces executable DAG workflows over paper-search tools, improving Hit@5 from 58.0 to 77.0. Supervised by **[Prof. Bingxin Zhao](https://www.bingxinzhao.com/)** and **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**.
 - **Agent Protocol Benchmarking ([ProtocolBench](https://github.com/ulab-uiuc/AgentProtocols)):** Built a benchmark for multi-agent protocols and ProtocolRouter, which picks protocols from task and runtime signals, improving failure recovery by up to 18%. Supervised by **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**.
 
-### Earlier Research <span class="experience-date">*2020 – 2024*</span>
+### Earlier Research <span style="float: right; font-size: 0.9em; font-weight: normal;">*2020 – 2024*</span>
 
 - **University of Chicago (Globus Lab):** Deployed AI/ML science models on the Garden platform with GPU inference on Delta HPC. Supervised by **[Dr. Eliu A. Huerta](https://scholar.google.com/citations?user=CZQuCS0AAAAJ&hl=en)**.
 - **Tsinghua University:** Non-contact heart-rate variability (HRV) monitoring with computer vision and remote photoplethysmography. Supervised by **[Prof. Yongqiang Lyu](https://www.linkedin.com/in/yongqianglu/)**.
 
 ## Education
 
-**![UIUC](../images/uiuc.png){: width="24px"} University of Illinois Urbana-Champaign (UIUC)** <span class="experience-date">*Aug 2023 – May 2026*</span><br>
+**![UIUC](../images/uiuc.png){: width="24px"} University of Illinois Urbana-Champaign (UIUC)** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Aug 2023 – May 2026*</span><br>
 B.S. in Mathematics + Computer Science, GPA: 3.98/4.0, *Magna Cum Laude*
 
-**🌱 Gap Year** <span class="experience-date">*Jan 2023 – Aug 2023*</span>
+**🌱 Gap Year** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jan 2023 – Aug 2023*</span>
 
-**![HUST](../images/hust.png){: width="24px"} Huazhong University of Science and Technology (HUST)** <span class="experience-date">*Sep 2021 – Jan 2023*</span><br>
+**![HUST](../images/hust.png){: width="24px"} Huazhong University of Science and Technology (HUST)** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2021 – Jan 2023*</span><br>
 Undergraduate Studies (Transferred)
 
 ## Academic Service

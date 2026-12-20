@@ -22,10 +22,8 @@
     if (document.documentElement.getAttribute('data-theme') !== 'light') {
       document.documentElement.setAttribute('data-theme', 'light');
     }
-    // Only write when the class changes, since this observer watches class itself.
-    const classes = document.documentElement.classList;
-    if (classes.contains('dark')) classes.remove('dark');
-    if (!classes.contains('light')) classes.add('light');
+    document.documentElement.classList.remove('dark');
+    document.documentElement.classList.add('light');
   });
 
   observer.observe(document.documentElement, {
