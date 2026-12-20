@@ -8,13 +8,15 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. I recently graduated with a B.S. in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign (UIUC)**. My research interests focus on **reinforcement learning (RL), inference, and AI agents**. At **Together AI**, I work on **RL algorithms and platforms** in collaboration with **[Ivan Provilkov](https://www.linkedin.com/in/ivan-provilkov/)** and **[Max Ryabinin](https://mryab.github.io/)**, and previously worked on speculative decoding and quantization with **[Dr. Shirley Wu](https://xwushirley.github.io/)** and **[Dr. Ben Athiwaratkun](https://benathi.github.io/)**. I also lead Performance & Evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
+I am **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. My research focuses on **LLM post-training, efficient inference, and AI agents**. At Together AI, I work on reinforcement learning algorithms and scalable post-training infrastructure. I also lead Performance & Evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
 
-In industry experience, I have interned at **Nexa AI**, where I worked on on-device models and AI agents; at **Snowflake**, focusing on embedding models and hybrid retrieval systems; and at **TikTok**, where I developed multimodal recommendation models.
+I received my B.S. in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign (UIUC)**. I have also conducted research at **[UIUC U-Lab](https://ulab-uiuc.github.io/)**, the **University of Chicago**, and **Tsinghua University**.
 
-In academic research, I have worked at **[UIUC U-Lab](https://ulab-uiuc.github.io/)** under the supervision of **[Prof. Jiaxuan You](https://jiaxuan.web.illinois.edu/)**, researching AI agent communication protocols and multi-agent benchmarking. I have also conducted research at the **University of Chicago** under the supervision of **[Dr. Eliu A. Huerta](https://scholar.google.com/citations?user=CZQuCS0AAAAJ&hl=en)**, focusing on AI deployment, and at **Tsinghua University** under the guidance of **[Prof. Yongqiang Lyu](https://www.linkedin.com/in/yongqianglu/)**, focusing on computer vision and digital signal processing.
+Previously, I interned at **Nexa AI**, where I worked on on-device models and AI agents, at **Snowflake**, where I focused on embedding models and hybrid retrieval, and at **TikTok**, where I developed multimodal recommendation models.
 
-Outside of research, I enjoy fitness and strategy games such as Go, and I'm always up for a game of billiards. Whether it's a Go board or a pool table, I love games that reward careful planning and precise execution.
+Outside of research, I enjoy fitness and strategy games such as Go, and I'm always up for a game of billiards.
+
+*Think several moves ahead. Make every move count.*
 
 ## Research Interests
 
@@ -135,7 +137,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
 
-- **Real-Time Multimodal Inference ([SGLang-Omni](https://github.com/sgl-project/sglang-omni)):** Leading Performance & Evaluation for serving full-duplex, turn-based, and cascaded speech models, focusing on concurrency, interruption handling, and benchmarking; acknowledged in the [SGLang blog](https://www.sglang.io/blog/omni-interactive-runtime).
+- **Real-Time Multimodal Inference:** Leading performance optimization and evaluation for full-duplex, turn-based, and cascaded speech models, focusing on serving concurrency, interruption handling, and reproducible benchmarking. [[Roadmap]](https://github.com/sgl-project/sglang-omni/issues/2994) [[Blog]](https://www.sglang.io/blog/omni-interactive-runtime)
 
 ### ![Nexa AI](../images/Nexa.png){: width="24px"} Nexa AI <span style="font-size: 0.8em; font-weight: normal;">(acquired by Qualcomm)</span> – AI Research Engineer Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Dec 2025*</span>
 
