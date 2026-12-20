@@ -85,7 +85,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
   **Jisen Li**<sup>*†</sup>, Zhizhou Sha<sup>*</sup>, Xu Yang<sup>*</sup>, Yuqing Jian, Zhongzhu Zhou
 - <span class="pub-venue">ICLR 2027</span> **WingBench: Benchmarking How AI Agents Search for Better Designs**<br>
   Yiming Yang<sup>*</sup>, David Xia<sup>*</sup>, **Jisen Li**, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench)
+  [[Paper]](https://arxiv.org/abs/2611.28418) [[Code]](https://github.com/davidxia3/wingbench) [[Project]](https://davidxia3.github.io/wingbench/)
 - <span class="pub-venue">WSDM 2027</span> **Did the Judge See the Answer? A Crossed Dose–Response Audit of LLM Relevance Judgments**
 - <span class="pub-venue">NeurIPS 2026</span> **OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization**<br>
   Zhongzhu Zhou<sup>*</sup>, Donglin Zhuang<sup>*</sup>, **Jisen Li**, et al.<br>
@@ -104,22 +104,22 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
   [[Paper]](https://arxiv.org/abs/2511.18643) [[Code]](https://github.com/Summer-Summer/Kitty)
 - <span class="pub-venue">COLM 2026 Workshop</span> **Multi-Turn Agentic Scientific Literature Search via Workflow Induction** (PaperPilot)<br>
   **Jisen Li**, Bingxuan Li, Nanyi Jiang, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2607.00597) [[Code]](https://github.com/mtilyxuegao/PaperPilot)
+  [[Paper]](https://arxiv.org/abs/2607.00597) [[Code]](https://github.com/mtilyxuegao/PaperPilot) [[Demo]](https://paperpilot.papersearch.org/)
 - <span class="pub-venue">NeurIPS 2026 Workshop</span> **Local or Escalate? Post-Training Expert Routing for Real-Time Duplex Speech Models**<br>
   Ruoyu He<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2611.01639)
 - <span class="pub-venue">Preprint</span> **GameSWE: Evaluating Coding Agents in Live Game Runtimes**<br>
   Hui Shen<sup>*</sup>, Zhihan Liu<sup>*</sup>, Xingzhi Li<sup>*</sup>, …, **Jisen Li**, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2611.39516)
+  [[Paper]](https://arxiv.org/abs/2611.39516) [[Code]](https://github.com/Touchstone-AI-Lab/Game-SWE) [[Project]](https://touchstone-ai-lab.github.io/bench/game-swe/)
 - <span class="pub-venue">Preprint</span> **Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**<br>
   Zhen Zhang<sup>*</sup>, Changyi Yang<sup>*</sup>, Xuehai He, …, **Jisen Li**, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2611.27376)
+  [[Paper]](https://arxiv.org/abs/2611.27376) [[Code]](https://github.com/UCSB-AI/CSPD)
 - <span class="pub-venue">Preprint</span> **On-Policy Residual Learning for Diffusion Language Models** (ORL)<br>
   Yifan Yu<sup>*</sup>, Yuqing Jian<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2610.20687) [[Code]](https://github.com/Introspective-Diffusion/ORL) [[Project]](https://introspective-diffusion.github.io/orl-dlm/)
 - <span class="pub-venue">Preprint</span> **QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs**<br>
   Weili Xu<sup>*</sup>, **Jisen Li**<sup>*</sup>, Yuqing Jian<sup>*</sup>, et al.<br>
-  [[Paper]](https://arxiv.org/abs/2609.39223)
+  [[Paper]](https://arxiv.org/abs/2609.39223) [[Code]](https://github.com/QATFactory/QATFactory) [[Project]](https://weilixu.com/QATFactory-web/)
 - <span class="pub-venue">Preprint</span> **SAW-INT4: System-Aware 4-Bit KV-Cache Quantization for Real-World LLM Serving**<br>
   Jinda Jia<sup>*</sup>, **Jisen Li**<sup>*</sup>, et al.<br>
   [[Paper]](https://arxiv.org/abs/2604.19157) [[Code]](https://github.com/togethercomputer/saw-int4)
