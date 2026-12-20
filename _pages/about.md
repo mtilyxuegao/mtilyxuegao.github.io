@@ -20,7 +20,7 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ## Research Interests
 
-- **Post-Training:** Reinforcement learning (RL) algorithms, agentic RL with environment rewards, and scalable RL training platforms.
+- **Post-Training:** Supervised fine-tuning (SFT), reinforcement learning (RL) algorithms, agentic RL with environment rewards, and scalable RL training platforms.
 - **Inference:** Speculative decoding, KV cache quantization, and efficient model serving.
 - **Agentic AI:** Agents with memory, planning, and decision-making for collaboration.
 
