@@ -1,14 +1,14 @@
 ---
 permalink: /
 title: ""
-excerpt: "Jisen Li is an AI researcher at Together AI working on reinforcement learning, scalable post-training systems, efficient inference, and AI agents."
+excerpt: "Jisen Li is an AI researcher working on LLM post-training, efficient inference, and AI agents. Previously at Together AI. UIUC alumnus."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am **Jisen Li**, an **AI Researcher at [Together AI](https://www.together.ai/)**. My research focuses on **LLM post-training, efficient inference, and AI agents**. At Together AI, I work on reinforcement learning algorithms and scalable post-training infrastructure. I also lead Performance & Evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
+I am **Jisen Li**, an AI researcher focused on **LLM post-training, efficient inference, and AI agents**. Previously, I worked on reinforcement learning algorithms and scalable post-training infrastructure at **[Together AI](https://www.together.ai/)**. I also lead Performance & Evaluation for **[SGLang-Omni](https://github.com/sgl-project/sglang-omni)**, an open-source runtime for real-time full-duplex multimodal inference.
 
 I received my B.S. in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign (UIUC)**. I have also conducted research at **[UIUC U-Lab](https://ulab-uiuc.github.io/)**, the **University of Chicago**, and **Tsinghua University**.
 
@@ -110,12 +110,12 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 
 ## Industry Experience
 
-### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2025 – Present*</span>
+### ![Together AI](../images/together.svg){: width="24px"} Together AI – AI Researcher / Research Intern <span style="float: right; font-size: 0.9em; font-weight: normal;">*Oct 2025 – Dec 2026*</span>
 
-- **RL Post-Training ([Together Post-Training](https://www.together.ai/blog/together-post-training)):** Developed production RL post-training systems for Together's platform, supporting user-written SFT/RL loops, async RL, trainer–generator orchestration, full-weight/LoRA training, and multi-LoRA serving. Also improved async RL fault tolerance and studied how policy staleness affects training stability.
-- **Diffusion LLM Post-Training ([ORL](https://introspective-diffusion.github.io/orl-dlm/)):** On-policy residual learning that trains diffusion LLMs on their own denoising trajectories, achieving ~6.9× end-to-end throughput.
-- **Speculative Decoding ([Aurora](https://aurora-spec-ai.github.io/)):** Training–serving system that continuously learns speculators from live inference traces, achieving 1.45× speedup on frontier models.
-- **Quantization ([OSCAR](https://oscar-quantize.github.io/), [Kitty](https://github.com/Summer-Summer/Kitty), [SAW-INT4](https://arxiv.org/abs/2604.19157), [QATFactory](https://arxiv.org/abs/2609.39223)):** 2–4-bit KV-cache quantization at near-FP16 accuracy and quantization-aware training for low-bit deployment.
+- **RL Post-Training** — Built production-scale RL post-training systems for [Together Post-Training](https://www.together.ai/blog/together-post-training), focusing on RL algorithms, asynchronous RL, distributed training and inference, fault tolerance, and policy staleness.
+- **Diffusion LLMs** — Co-first author of [ORL](https://introspective-diffusion.github.io/orl-dlm/), achieving up to **6.9× end-to-end inference throughput** with an optimized inference engine.
+- **Speculative Decoding** — Core contributor to [Aurora](https://aurora-spec-ai.github.io/) (ICML 2026), a unified training–serving system for adaptive speculative decoding, achieving **1.45× speedup** on frontier models.
+- **Quantization** — Co-first author of [QATFactory](https://weilixu.com/QATFactory-web/) and [SAW-INT4](https://github.com/togethercomputer/saw-int4), and core contributor to [OSCAR](https://oscar-quantize.github.io/) (NeurIPS 2026) and [Kitty](https://github.com/Summer-Summer/Kitty) (MLSys 2026 Oral).
 
 ### ![SGLang](../images/sglang.png){: width="24px"} SGLang-Omni <span style="font-size: 0.8em; font-weight: normal;">(Open Source)</span> – Performance & Evaluation Lead <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2026 – Present*</span>
 
