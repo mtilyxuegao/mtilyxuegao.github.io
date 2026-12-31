@@ -150,8 +150,6 @@ Outside of research, I enjoy fitness and strategy games such as Go, and I'm alwa
 **![UIUC](../images/uiuc.png){: width="24px"} University of Illinois Urbana-Champaign (UIUC)** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Aug 2023 – May 2026*</span><br>
 B.S. in Mathematics + Computer Science, GPA: 3.98/4.0, *Magna Cum Laude*
 
-**🌱 Gap Year** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jan 2023 – Aug 2023*</span>
-
 ## Academic Service
 
 - Reviewer, **ICLR 2027**, **MLSys 2027**, **CVPR 2027**
