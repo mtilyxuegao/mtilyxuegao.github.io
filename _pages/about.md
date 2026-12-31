@@ -152,9 +152,6 @@ B.S. in Mathematics + Computer Science, GPA: 3.98/4.0, *Magna Cum Laude*
 
 **🌱 Gap Year** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Jan 2023 – Aug 2023*</span>
 
-**![HUST](../images/hust.png){: width="24px"} Huazhong University of Science and Technology (HUST)** <span style="float: right; font-size: 0.9em; font-weight: normal;">*Sep 2021 – Jan 2023*</span><br>
-Undergraduate Studies (Transferred)
-
 ## Academic Service
 
 - Reviewer, **ICLR 2027**, **MLSys 2027**, **CVPR 2027**
